@@ -1,0 +1,73 @@
+name: paschaloliver
+description: "A new Flutter project."
+
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.0
+
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # The following adds the Cupertino Icons font to your application.
+  # Use with the CupertinoIcons class for iOS style icons.
+  cupertino_icons: ^1.0.8
+  get: ^4.7.3
+  intl: ^0.20.2
+  dio: ^5.9.0
+  dartz: ^0.10.1
+  image_picker: ^1.2.1
+  flutter_image_compress: ^2.3.0
+  flutter_secure_storage: ^9.2.4
+  flutter_dotenv: ^6.0.0
+  pretty_dio_logger: ^1.4.0
+  country_picker: ^2.0.27
+  google_fonts: ^6.3.3
+  file_picker: ^10.3.8
+  google_maps_flutter: ^2.14.0
+  geolocator: ^14.0.2
+  geocoding: ^3.0.0
+  country_state_city_picker: ^1.2.8
+  share_plus: ^10.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+
+  flutter_lints: ^5.0.0
+
+
+flutter:
+
+
+  uses-material-design: true
+
+  # To add assets to your application, add an assets section, like this:
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/information/
+    - assets/profile/
+    - assets/
+    - assets/message/
+    - assets/calender/
+
+
+
+
+
+
+  # fonts:
+  #   - family: SF Pro
+  #     fonts:
+  #       - asset: assets/fonts/sfpro/SF-Pro-Display-Regular.otf
+  #         weight: 400
+  #       - asset: assets/fonts/sfpro/SF-Pro-Display-Medium.otf
+  #         weight: 500
+  #       - asset: assets/fonts/sfpro/SF-Pro-Display-Semibold.otf
+  #         weight: 600
